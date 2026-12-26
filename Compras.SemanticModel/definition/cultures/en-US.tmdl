@@ -96,6 +96,16 @@ cultureInfo en-US
 			          "ubicacion": {
 			            "State": "Generated"
 			          }
+			        },
+			        {
+			          "Location": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -127,16 +137,6 @@ cultureInfo en-US
 			        {
 			          "region": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "location": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.818
 			          }
 			        },
 			        {
@@ -370,16 +370,6 @@ cultureInfo en-US
 			          "nombre": {
 			            "State": "Generated"
 			          }
-			        },
-			        {
-			          "NOMBRE CLIENTE": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
 			        }
 			      ]
 			    },
@@ -411,6 +401,16 @@ cultureInfo en-US
 			        {
 			          "estado": {
 			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Estatus Client": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -1599,7 +1599,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra.total_compras": {
+			    "calculation_group.total_compras": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -1645,7 +1645,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra.clientes_nuevos_ultimo_mes": {
+			    "calculation_group.clientes_nuevos_ultimo_mes": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -1675,7 +1675,7 @@ cultureInfo en-US
 			      ],
 			      "SemanticType": "Time"
 			    },
-			    "compra.mes_pasado": {
+			    "calculation_group.mes_pasado": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -1691,7 +1691,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra.total_de_clientes": {
+			    "calculation_group.total_de_clientes": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -1727,7 +1727,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra.monto_compra": {
+			    "calculation_group.monto_compra": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -1735,6 +1735,9 @@ cultureInfo en-US
 			        }
 			      },
 			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
 			      "Terms": [
 			        {
 			          "monto compra": {
@@ -1743,7 +1746,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra.total_productos": {
+			    "calculation_group.total_productos": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -2366,6 +2369,16 @@ cultureInfo en-US
 			          "año": {
 			            "State": "Generated"
 			          }
+			        },
+			        {
+			          "Year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -2535,7 +2548,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra.ranking_clientes_compras": {
+			    "calculation_group.ranking_clientes_compras": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -2707,7 +2720,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "calendario.samelastyear": {
+			    "calculation_group.samelastyear": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -2759,7 +2772,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra.compras_mes_anterior_PreviusMonth": {
+			    "calculation_group.compras_mes_anterior_PreviusMonth": {
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "Calculation group",
@@ -2774,42 +2787,238 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
-			    }
-			  },
-			  "Relationships": {
-			    "calendario_date_date_hierarchy_has_calendario_date_quarter": {
-			      "Binding": {
-			        "ConceptualEntity": "Calendario"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "calendario.date.date_hierarchy": {
-			          "Target": {
-			            "Entity": "calendario.date.date_hierarchy"
-			          }
-			        },
-			        "calendario.date.quarter": {
-			          "Target": {
-			            "Entity": "calendario.date.quarter"
-			          }
+			    },
+			    "compra.calcula": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Compras",
+			          "ConceptualProperty": "CALCULA"
 			        }
 			      },
-			      "Phrasings": [
+			      "State": "Generated",
+			      "Terms": [
 			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "calendario.date.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "calendario.date.quarter"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "date_hierarchies_have_quarters"
+			          "calcula": {
+			            "State": "Generated"
+			          }
 			        }
 			      ]
 			    },
+			    "calculation_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calculation group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "calculation group": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "calculation category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "calculation organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "calculation bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "calculation class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "calculation crew": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "calculation team": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "calculation_group.calculation_group_column": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calculation group",
+			          "ConceptualProperty": "Calculation group column"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "calculation group column": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "group column": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "calculation category column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "calculation organization column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "category column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "organization column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "calculation bracket column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "calculation class column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "calculation crew column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "calculation team column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "bracket column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "class column": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "calculation_group.ordinal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Calculation group",
+			          "ConceptualProperty": "Ordinal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ordinal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
 			    "calendario_date_date_hierarchy_has_calendario_date_year": {
 			      "Binding": {
 			        "ConceptualEntity": "Calendario"
@@ -3694,7 +3903,73 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra_has_compras_mes_anterior_PreviusMonth": {
+			    "calculation_group_has_ordinal": {
+			      "Binding": {
+			        "ConceptualEntity": "Calculation group"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calculation_group": {
+			          "Target": {
+			            "Entity": "calculation_group"
+			          }
+			        },
+			        "calculation_group.ordinal": {
+			          "Target": {
+			            "Entity": "calculation_group.ordinal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calculation_group"
+			            },
+			            "Object": {
+			              "Role": "calculation_group.ordinal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calculation_groups_have_ordinals"
+			        }
+			      ]
+			    },
+			    "calculation_group_has_calculation_group_column": {
+			      "Binding": {
+			        "ConceptualEntity": "Calculation group"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calculation_group": {
+			          "Target": {
+			            "Entity": "calculation_group"
+			          }
+			        },
+			        "calculation_group.calculation_group_column": {
+			          "Target": {
+			            "Entity": "calculation_group.calculation_group_column"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calculation_group"
+			            },
+			            "Object": {
+			              "Role": "calculation_group.calculation_group_column"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "calculation_groups_have_calculation_group_columns"
+			        }
+			      ]
+			    },
+			    "compra_has_calcula": {
 			      "Binding": {
 			        "ConceptualEntity": "Compras"
 			      },
@@ -3705,9 +3980,9 @@ cultureInfo en-US
 			            "Entity": "compra"
 			          }
 			        },
-			        "compra.compras_mes_anterior_PreviusMonth": {
+			        "compra.calcula": {
 			          "Target": {
-			            "Entity": "compra.compras_mes_anterior_PreviusMonth"
+			            "Entity": "compra.calcula"
 			          }
 			        }
 			      },
@@ -3718,7 +3993,40 @@ cultureInfo en-US
 			              "Role": "compra"
 			            },
 			            "Object": {
-			              "Role": "compra.compras_mes_anterior_PreviusMonth"
+			              "Role": "compra.calcula"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "compras_have_calcula"
+			        }
+			      ]
+			    },
+			    "compra_has_calculation_group_compras_mes_anterior_PreviusMonth": {
+			      "Binding": {
+			        "ConceptualEntity": "Compras"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "compra": {
+			          "Target": {
+			            "Entity": "compra"
+			          }
+			        },
+			        "calculation_group.compras_mes_anterior_PreviusMonth": {
+			          "Target": {
+			            "Entity": "calculation_group.compras_mes_anterior_PreviusMonth"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "compra"
+			            },
+			            "Object": {
+			              "Role": "calculation_group.compras_mes_anterior_PreviusMonth"
 			            }
 			          },
 			          "State": "Generated",
@@ -3760,7 +4068,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra_has_calendario_samelastyear": {
+			    "compra_has_calculation_group_samelastyear": {
 			      "Binding": {
 			        "ConceptualEntity": "Compras"
 			      },
@@ -3771,9 +4079,9 @@ cultureInfo en-US
 			            "Entity": "compra"
 			          }
 			        },
-			        "calendario.samelastyear": {
+			        "calculation_group.samelastyear": {
 			          "Target": {
-			            "Entity": "calendario.samelastyear"
+			            "Entity": "calculation_group.samelastyear"
 			          }
 			        }
 			      },
@@ -3784,7 +4092,7 @@ cultureInfo en-US
 			              "Role": "compra"
 			            },
 			            "Object": {
-			              "Role": "calendario.samelastyear"
+			              "Role": "calculation_group.samelastyear"
 			            }
 			          },
 			          "State": "Generated",
@@ -3859,20 +4167,20 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra_has_ranking_clientes_compras": {
+			    "calculation_group_has_ranking_clientes_compras": {
 			      "Binding": {
-			        "ConceptualEntity": "Compras"
+			        "ConceptualEntity": "Calculation group"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "compra": {
+			        "calculation_group": {
 			          "Target": {
-			            "Entity": "compra"
+			            "Entity": "calculation_group"
 			          }
 			        },
-			        "compra.ranking_clientes_compras": {
+			        "calculation_group.ranking_clientes_compras": {
 			          "Target": {
-			            "Entity": "compra.ranking_clientes_compras"
+			            "Entity": "calculation_group.ranking_clientes_compras"
 			          }
 			        }
 			      },
@@ -3880,15 +4188,15 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "compra"
+			              "Role": "calculation_group"
 			            },
 			            "Object": {
-			              "Role": "compra.ranking_clientes_compras"
+			              "Role": "calculation_group.ranking_clientes_compras"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "compras_have_ranking_clientes_compras"
+			          "ID": "calculation_groups_have_ranking_clientes_compras"
 			        }
 			      ]
 			    },
@@ -4342,7 +4650,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra_has_total_productos": {
+			    "compra_has_calculation_group_total_productos": {
 			      "Binding": {
 			        "ConceptualEntity": "Compras"
 			      },
@@ -4353,9 +4661,9 @@ cultureInfo en-US
 			            "Entity": "compra"
 			          }
 			        },
-			        "compra.total_productos": {
+			        "calculation_group.total_productos": {
 			          "Target": {
-			            "Entity": "compra.total_productos"
+			            "Entity": "calculation_group.total_productos"
 			          }
 			        }
 			      },
@@ -4366,7 +4674,7 @@ cultureInfo en-US
 			              "Role": "compra"
 			            },
 			            "Object": {
-			              "Role": "compra.total_productos"
+			              "Role": "calculation_group.total_productos"
 			            }
 			          },
 			          "State": "Generated",
@@ -4375,7 +4683,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra_has_monto_compra": {
+			    "compra_has_calculation_group_total_de_clientes": {
 			      "Binding": {
 			        "ConceptualEntity": "Compras"
 			      },
@@ -4386,9 +4694,9 @@ cultureInfo en-US
 			            "Entity": "compra"
 			          }
 			        },
-			        "compra.monto_compra": {
+			        "calculation_group.total_de_clientes": {
 			          "Target": {
-			            "Entity": "compra.monto_compra"
+			            "Entity": "calculation_group.total_de_clientes"
 			          }
 			        }
 			      },
@@ -4399,40 +4707,7 @@ cultureInfo en-US
 			              "Role": "compra"
 			            },
 			            "Object": {
-			              "Role": "compra.monto_compra"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "compras_have_monto_compra"
-			        }
-			      ]
-			    },
-			    "compra_has_total_de_clientes": {
-			      "Binding": {
-			        "ConceptualEntity": "Compras"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "compra": {
-			          "Target": {
-			            "Entity": "compra"
-			          }
-			        },
-			        "compra.total_de_clientes": {
-			          "Target": {
-			            "Entity": "compra.total_de_clientes"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "compra"
-			            },
-			            "Object": {
-			              "Role": "compra.total_de_clientes"
+			              "Role": "calculation_group.total_de_clientes"
 			            }
 			          },
 			          "State": "Generated",
@@ -4441,7 +4716,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra_has_mes_pasado": {
+			    "compra_has_calculation_group_mes_pasado": {
 			      "Binding": {
 			        "ConceptualEntity": "Compras"
 			      },
@@ -4452,9 +4727,9 @@ cultureInfo en-US
 			            "Entity": "compra"
 			          }
 			        },
-			        "compra.mes_pasado": {
+			        "calculation_group.mes_pasado": {
 			          "Target": {
-			            "Entity": "compra.mes_pasado"
+			            "Entity": "calculation_group.mes_pasado"
 			          }
 			        }
 			      },
@@ -4465,7 +4740,7 @@ cultureInfo en-US
 			              "Role": "compra"
 			            },
 			            "Object": {
-			              "Role": "compra.mes_pasado"
+			              "Role": "calculation_group.mes_pasado"
 			            }
 			          },
 			          "State": "Generated",
@@ -4474,7 +4749,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra_has_clientes_nuevos_ultimo_mes": {
+			    "compra_has_calculation_group_clientes_nuevos_ultimo_mes": {
 			      "Binding": {
 			        "ConceptualEntity": "Compras"
 			      },
@@ -4485,9 +4760,9 @@ cultureInfo en-US
 			            "Entity": "compra"
 			          }
 			        },
-			        "compra.clientes_nuevos_ultimo_mes": {
+			        "calculation_group.clientes_nuevos_ultimo_mes": {
 			          "Target": {
-			            "Entity": "compra.clientes_nuevos_ultimo_mes"
+			            "Entity": "calculation_group.clientes_nuevos_ultimo_mes"
 			          }
 			        }
 			      },
@@ -4498,7 +4773,7 @@ cultureInfo en-US
 			              "Role": "compra"
 			            },
 			            "Object": {
-			              "Role": "compra.clientes_nuevos_ultimo_mes"
+			              "Role": "calculation_group.clientes_nuevos_ultimo_mes"
 			            }
 			          },
 			          "State": "Generated",
@@ -4507,7 +4782,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "compra_has_total_compras": {
+			    "compra_has_calculation_group_total_compras": {
 			      "Binding": {
 			        "ConceptualEntity": "Compras"
 			      },
@@ -4518,9 +4793,9 @@ cultureInfo en-US
 			            "Entity": "compra"
 			          }
 			        },
-			        "compra.total_compras": {
+			        "calculation_group.total_compras": {
 			          "Target": {
-			            "Entity": "compra.total_compras"
+			            "Entity": "calculation_group.total_compras"
 			          }
 			        }
 			      },
@@ -4531,7 +4806,7 @@ cultureInfo en-US
 			              "Role": "compra"
 			            },
 			            "Object": {
-			              "Role": "compra.total_compras"
+			              "Role": "calculation_group.total_compras"
 			            }
 			          },
 			          "State": "Generated",
@@ -5509,6 +5784,84 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "cedi_are_in_regions"
+			        }
+			      ]
+			    },
+			    "cedi_in_ubicacion": {
+			      "Binding": {
+			        "ConceptualEntity": "Cedis"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "cedi": {
+			          "Target": {
+			            "Entity": "cedi"
+			          }
+			        },
+			        "cedi.ubicacion": {
+			          "Target": {
+			            "Entity": "cedi.ubicacion"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "cedi.ubicacion"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "cedi"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "cedi.ubicacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "cedi_are_in_ubicacions"
+			        }
+			      ]
+			    },
+			    "calendario_date_date_hierarchy_has_calendario_date_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "Calendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "calendario.date.date_hierarchy": {
+			          "Target": {
+			            "Entity": "calendario.date.date_hierarchy"
+			          }
+			        },
+			        "calendario.date.quarter": {
+			          "Target": {
+			            "Entity": "calendario.date.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "calendario.date.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "calendario.date.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "date_hierarchies_have_quarters"
 			        }
 			      ]
 			    },

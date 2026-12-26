@@ -60,8 +60,7 @@ table 'Calculation group'
 			    ALLSELECTED(Clientes[NOMBRE]),
 			    [total compras],
 			    ,
-			    DESC,
-			    SKIP
+			    DESC,Dense
 			)
 			
 			

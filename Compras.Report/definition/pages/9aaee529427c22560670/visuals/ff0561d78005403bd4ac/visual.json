@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "ff0561d78005403bd4ac",
   "position": {
-    "x": 96,
-    "y": 16,
-    "z": 11000,
-    "height": 64,
-    "width": 384,
-    "tabOrder": 11000
+    "x": 16,
+    "y": 120,
+    "z": 10000,
+    "height": 96,
+    "width": 192,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,10 +19,25 @@
               {
                 "textRuns": [
                   {
+                    "value": "PANEL DE ANÁLISIS",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "9pt",
+                      "fontWeight": "bold",
+                      "color": "#F4A27A"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
                     "value": "Resumen de compras",
                     "textStyle": {
                       "fontFamily": "Arial",
-                      "fontSize": "28pt"
+                      "fontSize": "20pt",
+                      "fontWeight": "bold",
+                      "color": "#FFFFFF"
                     }
                   }
                 ]
@@ -40,6 +55,53 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
                 }
               }
             }

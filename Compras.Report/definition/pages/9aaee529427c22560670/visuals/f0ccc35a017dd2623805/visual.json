@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "f0ccc35a017dd2623805",
   "position": {
-    "x": 13.228448176428524,
-    "y": 417.64100671295768,
-    "z": 4000,
-    "height": 287.24630325959077,
-    "width": 423.31034164571275,
-    "tabOrder": 4000
+    "x": 240,
+    "y": 420,
+    "z": 3000,
+    "height": 284,
+    "width": 400,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "azureMap",
@@ -164,7 +164,7 @@
             "zoom": {
               "expr": {
                 "Literal": {
-                  "Value": "3.74D"
+                  "Value": "3.63D"
                 }
               }
             },
@@ -383,7 +383,69 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Cantidad de Clientes por Region'"
+                  "Value": "'Total  Clients per Region'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E3E6EE'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }

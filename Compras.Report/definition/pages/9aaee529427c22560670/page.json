@@ -86,14 +86,35 @@
   },
   "visualInteractions": [
     {
-      "source": "d51167d90654dc17150e",
-      "target": "c4825050ed9a1b9326ca",
-      "type": "HighlightFilter"
-    },
-    {
       "source": "eff2572c8665e0c9d825",
       "target": "5a540ad85dd7d3e01426",
       "type": "NoFilter"
     }
-  ]
+  ],
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F3F4F8'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
 }

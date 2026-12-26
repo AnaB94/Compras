@@ -23,3 +23,33 @@ I use a import method for the conexion and only one join into oracle sql, the mo
 
 # LINK TO PBI
 https://app.powerbi.com/reportEmbed?reportId=8c9c66a7-7c51-4500-a23d-29a44f98190f&autoAuth=true&ctid=b1066a4d-f2ef-4dad-816c-810b2b0cbac0
+
+# Purchasing Dashboard
+
+This file is about the Purchasing process.
+
+It is a Star Schema data model that includes:
+
+3 Oracle-like dataset tables
+
+1 SharePoint dataset table
+
+1 Calendar table
+
+DAX Measures
+
+The dashboard includes the following DAX measures:
+
+Clientes\_Nuevos — New Customers
+
+Compras Mes Anterior — Previous Month Purchases (Time Intelligence)
+
+Rank de los Mejores Clientes — Top Customers Ranking
+
+SameLastYear — Same Period Last Year
+
+Total\_Compras — Total Purchases
+
+Total\_Clientes — Total Customers
+
+Total\_Productos — Total Products

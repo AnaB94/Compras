@@ -9,6 +9,15 @@
         "page": "2.3.0"
       },
       "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Custom16665089508173603.json",
+      "reportVersionAtImport": {
+        "visual": "2.12.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
     }
   },
   "filterConfig": {
@@ -147,6 +156,11 @@
           "name": "carrito_compras2947165385803654.png",
           "path": "carrito_compras2947165385803654.png",
           "type": "Image"
+        },
+        {
+          "name": "Custom16665089508173603.json",
+          "path": "Custom16665089508173603.json",
+          "type": "CustomTheme"
         }
       ]
     }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "5a540ad85dd7d3e01426",
   "position": {
-    "x": 438.96757495147023,
-    "y": 473.75368466460566,
-    "z": 9000,
-    "height": 231.90739808756919,
-    "width": 826.584226040693,
-    "tabOrder": 9000
+    "x": 656,
+    "y": 420,
+    "z": 8000,
+    "height": 284,
+    "width": 608,
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "lineChart",
@@ -136,7 +136,69 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Total de Clientes Mensuales por Estado'"
+                  "Value": "'Purchasing Trends by Customer Type'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E3E6EE'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }
