@@ -22,7 +22,7 @@ I use a import method for the conexion and only one join into oracle sql, the mo
 
 
 # LINK TO PBI
-https://app.powerbi.com/reportEmbed?reportId=8c9c66a7-7c51-4500-a23d-29a44f98190f&autoAuth=true&ctid=b1066a4d-f2ef-4dad-816c-810b2b0cbac0
+https://app.powerbi.com/view?r=eyJrIjoiOTRlZWMyZWUtMDA0YS00NDQ4LWFlZTgtMTg2MWRkODY2ODc1IiwidCI6ImIxMDY2YTRkLWYyZWYtNGRhZC04MTZjLTgxMGIyYjBjYmFjMCJ9
 
 # Purchasing Dashboard
 
